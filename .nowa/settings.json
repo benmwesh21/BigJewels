@@ -1,0 +1,11 @@
+{
+    "version": "3.7.3",
+    "app": {
+        "name": "bigjewels",
+        "bundleId": "com.example.bigjewels"
+    },
+    "main": {},
+    "experimental": {
+        "load_packages": true
+    }
+}
