@@ -1,5 +1,5 @@
 name: bigjewels
-description: "A new Nowa project."
+description: "An elegant, premium-tier Flutter application designed for a luxury jewelry shopping experience."
 publish_to: 'none'
 
 version: 1.0.0+1
@@ -13,17 +13,17 @@ dependencies:
 
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
-  nowa_runtime: ^0.1.3
   provider: ^6.1.5
   shared_preferences: ^2.5.4
   dio: ^5.9.1
   go_router: ^17.1.0
+  supabase_flutter: ^2.12.4
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
 
-  flutter_lints: ^5.0.0
+  flutter_lints: ^6.0.0
 
 
 # The following section is specific to Flutter packages.

@@ -1,24 +1,25 @@
-import 'package:flutter/material.dart';
-import 'package:nowa_runtime/nowa_runtime.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:bigjewels/globals/app_state.dart';
 import 'package:bigjewels/globals/router.dart';
+import 'package:supabase_flutter/supabase_flutter.dart';
+import 'package:bigjewels/globals/supabase_config.dart';
 
-@NowaGenerated()
 late final SharedPreferences sharedPrefs;
 
-@NowaGenerated()
-main() async {
+Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  await Supabase.initialize(
+    url: supabaseUrl,
+    anonKey: supabaseAnonKey,
+  );
   sharedPrefs = await SharedPreferences.getInstance();
 
   runApp(const MyApp());
 }
 
-@NowaGenerated({'visibleInNowa': false})
 class MyApp extends StatelessWidget {
-  @NowaGenerated()
   const MyApp({super.key});
 
   @override

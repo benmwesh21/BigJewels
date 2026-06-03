@@ -47,3 +47,11 @@ app.*.map.json
 # Nowa related
 .nowa/temp
 .nowa/thumbnail.png
+
+# Environment Secrets / Variables
+.env
+.env.local
+.env.*
+
+# Supabase Local state
+supabase/.temp/
